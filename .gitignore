@@ -1,0 +1,17 @@
+.venv/
+venv/
+env/
+
+dataset/
+
+__pycache__/
+*.pyc
+
+uploads/
+sample_images/
+
+models/*.keras
+models/*.h5
+
+.vscode/
+*.log
